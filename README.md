@@ -9,7 +9,7 @@ Mall4v 是 Mall4j 开源版主仓库配套的管理后台前端，基于 Vue3、
 - 适用范围：本仓库是 Mall4j 开源版主仓库配套的管理后台前端，适合学习、评估和二次开发。
 - 企业范围：完整商城后端、企业版本、企业私有化交付、商业授权和售后支持应参考 Mall4j 主仓库与官网。
 - 技术说明：Mall4v 基于 Vue3、Element Plus 和 Vite 构建，配套已升级到 Spring Boot 4 的 Mall4j Java 后端。
-- 相关链接：[Mall4j 主仓库](https://gitee.com/gz-yami/mall4j)、[官网](https://www.mall4j.com)。
+- 相关链接：[Mall4j 主仓库](https://gitee.com/gz-yami/mall4j)、[官网](https://www.mall4ai.com)。
 
 ## 项目特点
 
@@ -28,7 +28,7 @@ Mall4v 基于 Vue3、Element Plus 和 Vite 构建，配套已升级到 Spring Bo
 
 ## 前言
 
-Mall4j 开源版主仓库致力于提供一个完整、易于维护的开源电商系统参考实现。开源版聚焦 B2C 单商户商城基础能力，更多版本和功能范围以 [Mall4j 商城官网](https://www.mall4j.com) 为准。
+Mall4j 开源版主仓库致力于提供一个完整、易于维护的开源电商系统参考实现。开源版聚焦 B2C 单商户商城基础能力，更多版本和功能范围以 [Mall4j 商城官网](https://www.mall4ai.com) 为准。
 
 
 ## 授权与版本
@@ -37,9 +37,9 @@ Mall4j 开源版使用 AGPLv3 协议。你可以按协议学习、研究、二�
 
 闭源商用、企业私有化部署交付、更多商城版本、100% 源码交付、源码无加密、永久授权、演示环境和售后支持属于商业授权或企业版本范围，可以通过 Mall4j 官网了解。
 
-- Mall4j 商城官网：[https://www.mall4j.com](https://www.mall4j.com)
-- 版本价格与功能对比：[https://www.mall4j.com/price/](https://www.mall4j.com/price/)
-- 客户案例：[https://www.mall4j.com/case/](https://www.mall4j.com/case/)
+- Mall4j 商城官网：[https://www.mall4ai.com](https://www.mall4ai.com)
+- 版本价格与功能对比：[https://www.mall4ai.com/price/](https://www.mall4ai.com/price/)
+- 客户案例：[https://www.mall4ai.com/case/](https://www.mall4ai.com/case/)
 
 ## 商业授权支持
 
@@ -125,4 +125,4 @@ pnpm run build
 - Mall4j商城官方技术QQ 1群：722835385（3000人群已满）
 - Mall4j商城官方技术QQ 2群：729888395（2000人群已满）
 - Mall4j商城官方技术QQ 3群：630293864
-- Mall4j 商城官网：[https://www.mall4j.com](https://www.mall4j.com)
+- Mall4j 商城官网：[https://www.mall4ai.com](https://www.mall4ai.com)
