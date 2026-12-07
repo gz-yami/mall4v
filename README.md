@@ -38,8 +38,8 @@ Mall4j 开源版使用 AGPLv3 协议。你可以按协议学习、研究、二�
 闭源商用、企业私有化部署交付、更多商城版本、100% 源码交付、源码无加密、永久授权、演示环境和售后支持属于商业授权或企业版本范围，可以通过 Mall4j 官网了解。
 
 - Mall4j 商城官网：[https://www.mall4ai.com](https://www.mall4ai.com)
-- 版本价格与功能对比：[https://www.mall4ai.com/price/](https://www.mall4ai.com/price/)
-- 客户案例：[https://www.mall4ai.com/case/](https://www.mall4ai.com/case/)
+- 版本价格与功能对比：[https://www.mall4ai.com/pricing/](https://www.mall4ai.com/pricing/)
+- 客户案例：[https://www.mall4ai.com/cases/](https://www.mall4ai.com/cases/)
 
 ## 商业授权支持
 
